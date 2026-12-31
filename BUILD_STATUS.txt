@@ -1,0 +1,4 @@
+Nova AI Companion 0.1.1-preview
+Source project updated. Includes Nova-window targeting fix and GitHub Actions APK build workflow.
+No APK binary is included: this workspace has Java but no Android SDK, Gradle, adb, or Android build tools.
+Next step: run the included workflow or build locally, then install and test on the Android 14 device.
